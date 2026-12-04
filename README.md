@@ -8,6 +8,8 @@ I write keyword-focused blog articles, product and service pages, and titles and
 
 - Website (English): https://abdelrahman-seo.web.app/en/
 - Writing samples: https://github.com/abdelrahman-ayman-seo/seo-content-samples
+- LinkedIn: https://www.linkedin.com/in/abdelrahman-ayman-seo
+- Email: abdelrahman.ayman.contact@gmail.com
 
 ## Certificates
 
