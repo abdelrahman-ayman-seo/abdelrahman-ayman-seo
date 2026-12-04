@@ -13,7 +13,7 @@ I write keyword-focused blog articles, product and service pages, and titles and
 
 ## Certificates
 
-- HubSpot Academy: AEO Fundamentals (exam passed, 59/60, December 2026)
+- HubSpot Academy: AEO Fundamentals (exam passed, December 2026)
 - Semrush Academy: SEO Essentials with Semrush (exam passed, December 2026)
 - Semrush Academy: SEO Crash Course with Brian Dean (exam passed, December 2026)
 - Semrush Academy: Content Marketing Principles for Business (exam passed, December 2026)
