@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Abdelrahman Ayman
 
-<!--
-**abdelrahman-ayman-seo/abdelrahman-ayman-seo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**SEO Content Writer | Arabic & English** · Port Said, Egypt
 
-Here are some ideas to get you started:
+I write keyword-focused blog articles, product and service pages, and titles and meta descriptions. Each piece is built around one search phrase and written in plain language.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Portfolio
+
+- Website (English): https://abdelrahman-seo.web.app/en/
+- Writing samples: https://github.com/abdelrahman-ayman-seo/seo-content-samples
+
+## Certificates
+
+- HubSpot Academy: AEO Fundamentals (exam passed, 59/60, December 2026)
+- Semrush Academy: SEO Essentials with Semrush (exam passed, December 2026)
+- Semrush Academy: SEO Crash Course with Brian Dean (exam passed, December 2026)
+- Semrush Academy: Content Marketing Principles for Business (exam passed, December 2026)
+
+Other Semrush Academy courses: lessons completed, exams still to take. I will list them here once I pass.
+
+## Note
+
+My samples are practice pieces written from sample briefs, not client work.
