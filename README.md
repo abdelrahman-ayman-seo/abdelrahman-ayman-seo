@@ -19,6 +19,7 @@ I write keyword-focused blog articles, product and service pages, and titles and
 - Semrush Academy: SEO Essentials with Semrush (exam passed, December 2026)
 - Semrush Academy: SEO Crash Course with Brian Dean (exam passed, December 2026)
 - Semrush Academy: Content Marketing Principles for Business (exam passed, December 2026)
+- Semrush Academy: Local SEO Essentials with Semrush (exam passed, December 2026)
 
 Other Semrush Academy courses: lessons completed, exams still to take. I will list them here once I pass.
 
