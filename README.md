@@ -4,7 +4,7 @@
 
 I write keyword-focused blog articles, service pages and meta descriptions in Arabic and English. I start from the search intent, build each piece around one target phrase, and write it in plain language so a reader understands it from the first paragraph.
 
-Based in Port Said, Egypt. Available for freelance writing work.
+Based in Mansoura, Egypt. Available for freelance writing work.
 
 ## Skills
 
