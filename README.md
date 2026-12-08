@@ -26,8 +26,8 @@ SEO writing, keyword research, on-page SEO, local SEO, content marketing, answer
 ## Writing samples
 
 - [seo-content-samples](https://github.com/abdelrahman-ayman-seo/seo-content-samples): three practice pieces, each with the brief, the approach and the target keyword.
-- Portfolio (English): https://abdelrahman-seo.web.app/en/
-- Portfolio (Arabic): https://abdelrahman-seo.web.app/
+- Portfolio (English): https://abdelrahman-seo.web.app/
+- Portfolio (Arabic): https://abdelrahman-seo.web.app/ar/
 
 ## Contact
 
