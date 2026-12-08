@@ -12,16 +12,16 @@ SEO writing, keyword research, on-page SEO, local SEO, content marketing, answer
 
 ## Certifications
 
-| Certification | Issuer | Issued | Valid until |
-| --- | --- | --- | --- |
-| Getting Started with Semrush | Semrush Academy | Dec 8, 2026 | Dec 8, 2027 |
-| Local SEO Essentials with Semrush | Semrush Academy | Dec 7, 2026 | Dec 7, 2027 |
-| On-Page SEO and AI Search Essentials with Semrush | Semrush Academy | Dec 6, 2026 | Dec 6, 2027 |
-| Keyword Research Essentials with Semrush | Semrush Academy | Dec 5, 2026 | Dec 5, 2027 |
-| AEO Fundamentals | HubSpot Academy | Dec 4, 2026 | Jan 2, 2029 |
-| SEO Essentials with Semrush | Semrush Academy | Dec 3, 2026 | Dec 3, 2027 |
-| Semrush SEO Crash Course with Brian Dean | Semrush Academy | Dec 3, 2026 | Dec 3, 2027 |
-| Content Marketing Principles for Business | Semrush Academy | Dec 3, 2026 | Dec 3, 2027 |
+| Certification | Issuer |
+| --- | --- |
+| Getting Started with Semrush | Semrush Academy |
+| Local SEO Essentials with Semrush | Semrush Academy |
+| On-Page SEO and AI Search Essentials with Semrush | Semrush Academy |
+| Keyword Research Essentials with Semrush | Semrush Academy |
+| AEO Fundamentals | HubSpot Academy |
+| SEO Essentials with Semrush | Semrush Academy |
+| Semrush SEO Crash Course with Brian Dean | Semrush Academy |
+| Content Marketing Principles for Business | Semrush Academy |
 
 ## Writing samples
 
