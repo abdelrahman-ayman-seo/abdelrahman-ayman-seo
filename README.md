@@ -19,6 +19,7 @@ SEO writing, keyword research, on-page SEO, local SEO, content marketing, answer
 | On-Page SEO and AI Search Essentials with Semrush | Semrush Academy |
 | Keyword Research Essentials with Semrush | Semrush Academy |
 | AEO Fundamentals | HubSpot Academy |
+| Content Marketing Certification | HubSpot Academy |
 | SEO Essentials with Semrush | Semrush Academy |
 | Semrush SEO Crash Course with Brian Dean | Semrush Academy |
 | Content Marketing Principles for Business | Semrush Academy |
